@@ -694,3 +694,23 @@ body::before {
         gap: 8px;
     }
 }
+
+/* MOBILE WILDCORE TITLE FIX */
+@media screen and (max-width: 768px) {
+  .dubcee-container {
+    width: 100%;
+    max-width: 100%;
+    padding: 0 12px;
+    box-sizing: border-box;
+  }
+
+  .dubcee {
+    font-size: clamp(2.2rem, 10vw, 5rem);
+    width: 100%;
+    max-width: 100%;
+    white-space: nowrap;
+    letter-spacing: -0.04em;
+    text-align: center;
+    box-sizing: border-box;
+  }
+}
